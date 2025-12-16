@@ -1,0 +1,72 @@
+/* body {
+  background-image: url("train.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 490px 590px;
+  margin-top: 290px;
+}
+.hero{
+    margin-left: 700px;
+    margin-bottom: 400px;
+} */
+.hero {
+  width: 490px;
+  height: 590px;
+  background-image: url("train.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0 auto;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Push content to the top */
+  align-items: center;
+  padding-top: 20px; /* Controls how high or low the text starts */
+  border-radius: 10px;
+  font-size: larger;
+  font-size: 1rem;
+  width: 380px;
+  height: 490px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.hero h2{
+   font-size: 3rem;
+}
+.increment{
+    margin-top: 40px;
+    padding: 20px 39px;
+  border-radius: 7px;
+  background-color: #ff2e63	;
+  color: #3f72af	;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+  border-color: #3f72af;
+  cursor: pointer;
+}
+#reset{
+  margin-top: 7px;
+  margin-left: -110px;
+    padding: 1px 4px;
+  border-radius: 7px;
+  background-color: #ff2e63	;
+  color: #3f72af	;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+  border-color: #3f72af;
+  cursor: pointer;
+}
+#decrease{
+  
+  margin-top: -27px;
+  margin-left: 110px;
+    padding: 1px 4px;
+  border-radius: 7px;
+  background-color: #ff2e63	;
+  color: #3f72af	;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+  border-color: #3f72af;
+  cursor: pointer;
+}
